@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --color-ink:#080808; --color-char:#151515; --color-brand:#E50914;
+  --font-display:"Anton",Impact,sans-serif; --font-body:"Barlow",system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#fff;font-family:var(--font-body);overflow-x:hidden}
+section{scroll-margin-top:72px}
+:focus-visible{outline:2px solid #E50914;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
